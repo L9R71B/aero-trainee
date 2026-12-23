@@ -1,0 +1,11 @@
+ALGORITHME Trainee
+    LIRE vitesse_kmh, rho, cx, surface
+    SI vitesse_kmh < 0 OU rho <= 0 OU cx <= 0 OU surface <= 0 ALORS
+        AFFICHER "Parametres invalides"
+    SINON
+        v <- vitesse_kmh / 3.6
+        force <- 0.5 * rho * cx * surface * v * v
+        puissance <- force * v / 1000
+        AFFICHER force, " N", puissance, " kW"
+    FIN SI
+FIN ALGORITHME
